@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f4f6f8;
+  color: #1f2937;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.app {
+  width: min(960px, 92%);
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.hero {
+  margin-bottom: 24px;
+}
+
+.label {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 36px;
+}
+
+.description {
+  margin: 0;
+  max-width: 720px;
+  color: #4b5563;
+  line-height: 1.7;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.form {
+  display: grid;
+  grid-template-columns: 120px 1fr 220px 100px;
+  gap: 12px;
+}
+
+input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.form button,
+.actions button,
+.secondary-button {
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+}
+
+.secondary-button {
+  background: #111827;
+}
+
+.danger-button {
+  background: #dc2626 !important;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.status {
+  color: #6b7280;
+}
+
+.error {
+  padding: 12px;
+  border-radius: 10px;
+  background: #fee2e2;
+  color: #991b1b;
+  font-weight: 600;
+}
+
+.problem-list {
+  display: grid;
+  gap: 12px;
+}
+
+.problem-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  background: #f9fafb;
+}
+
+.problem-card h3 {
+  margin: 4px 0 8px;
+}
+
+.problem-number {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.meta {
+  margin: 0;
+  color: #4b5563;
+}
+
+.yes {
+  margin-left: 4px;
+  color: #16a34a;
+  font-weight: 700;
+}
+
+.no {
+  margin-left: 4px;
+  color: #dc2626;
+  font-weight: 700;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 160px;
+}
+
+@media (max-width: 760px) {
+  .form {
+    grid-template-columns: 1fr;
+  }
+
+  .problem-card {
+    flex-direction: column;
+  }
+
+  .actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
